@@ -1,0 +1,13 @@
+{
+  "manifest_version": 2,
+  "name": "React Icons SVG Picker",
+  "version": "1.0",
+  "description": "Click an icon on react-icons to copy its SVG to clipboard.",
+  "content_scripts": [
+    {
+      "matches": ["https://react-icons.github.io/react-icons/icons/ri/*"],
+      "js": ["content.js"]
+    }
+  ],
+  "permissions": ["clipboardWrite"]
+}
